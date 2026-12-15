@@ -1,0 +1,15 @@
+{
+  "name": "wow-server-manager",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "build": "npm run build -w server && npm run build -w web",
+    "test": "npm run test -w server && npm run test -w web",
+    "dev": "concurrently -n api,web \"npm run dev -w server\" \"npm run dev -w web\"",
+    "start": "npm run start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
