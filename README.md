@@ -30,3 +30,16 @@ npm run dev
 ## Licença
 
 GPL-2.0 (ver `LICENSE`).
+
+## Uso
+
+1. Backend aponta para a instalação do AzerothCore via `WOW_SERVER_ROOT`
+   (default: `/home/soejin/azerothcore/env/dist`).
+2. Variáveis: `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`,
+   `SOAP_URL`, `SOAP_USER`, `SOAP_PASSWORD`, `PORT` (default 4000).
+3. `npm run dev` sobe API (4000) + GUI (5173). A GUI abre em `http://localhost:5173`.
+
+## Aviso
+
+O cliente e os dados do jogo são propriedade da Blizzard. Este projeto apenas
+administra um servidor privado para uso pessoal/estudo.
