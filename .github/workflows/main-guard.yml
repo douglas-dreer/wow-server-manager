@@ -1,0 +1,21 @@
+name: Main Guard
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  source-branch:
+    name: main so aceita PR vindo de develop
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validar branch de origem
+        run: |
+          echo "origem: ${{ github.head_ref }}"
+          if [ "${{ github.head_ref }}" != "develop" ]; then
+            echo "::error::A branch main so aceita merges vindos de develop (fluxo: main -> develop -> feat)."
+            exit 1
+          fi
