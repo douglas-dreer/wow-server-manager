@@ -1,0 +1,12 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #14161a; color: #e6e6e6; }
+.app { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+nav button { margin-left: .5rem; }
+button { background: #2a2f38; color: #e6e6e6; border: 1px solid #3a414d; border-radius: 6px; padding: .4rem .8rem; cursor: pointer; }
+button.active, button:hover { background: #b58b2a; color: #111; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+td, th { border-bottom: 1px solid #2a2f38; padding: .35rem .5rem; text-align: left; }
+input, select { background: #1c2027; color: #e6e6e6; border: 1px solid #3a414d; border-radius: 6px; padding: .35rem .5rem; }
+.message { background: #2a2f38; padding: .6rem 1rem; border-radius: 6px; }
+.card { border: 1px solid #2a2f38; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
